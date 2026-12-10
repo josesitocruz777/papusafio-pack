@@ -502,6 +502,114 @@
       "path": "mods/zoomify-2.15.2+1.21.1.jar",
       "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
       "sha1": "9ec9c47e1d3465ea0cbd595b6d9d12227239c9a6"
+    },
+    {
+      "path": "resourcepacks/Captcha.zip",
+      "url": "https://raw.githubusercontent.com/josesitocruz777/papusafio-pack/main/pack/resourcepacks/Captcha.zip",
+      "sha1": "b70264149eda89cb9545182e73dd329e3ca4a574"
+    },
+    {
+      "path": "resourcepacks/cubic-sun-moon-v1.8.5.zip",
+      "url": "https://cdn.modrinth.com/data/g4bSYbrU/versions/zHa4qeKn/cubic-sun-moon-v1.8.5.zip",
+      "sha1": "16c5dbbe6214e5f2d7560707afaca9c71a8107fe"
+    },
+    {
+      "path": "resourcepacks/Default-Dark-Mode-1.20.2+-2025.5.0.zip",
+      "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/S7URnfmp/Default-Dark-Mode-1.20.2%2B-2025.5.0.zip",
+      "sha1": "176424b313f5cc70cdcf37f4cf55af3bab95dc50"
+    },
+    {
+      "path": "resourcepacks/enchanting-table-magic-circle.zip",
+      "url": "https://cdn.modrinth.com/data/gLbwPaHh/versions/91XQoqCV/Enchanting%20Table%20Magic%20Circle%20v.2.5%20%281.20.5%20-%201.21.8%29.zip",
+      "sha1": "caa3157ee7b00112eebcc06e147a97a70ce6ac23"
+    },
+    {
+      "path": "resourcepacks/Enchantment Outlines.zip",
+      "url": "https://cdn.modrinth.com/data/A32gwfe8/versions/OQyBZ2nD/Enchantment%20Outlines.zip",
+      "sha1": "3f38aac8df4c9ae74dacc94081a156168fdb0a86"
+    },
+    {
+      "path": "resourcepacks/EnderEyes_26.3_v3.1.zip",
+      "url": "https://cdn.modrinth.com/data/6GgEjSHS/versions/cQpC4L24/EnderEyes_26.3_v3.1.zip",
+      "sha1": "f0b2226223ad8e9aa58f27fcadb7eb6b0f43ce29"
+    },
+    {
+      "path": "resourcepacks/enhanced-boss-bars.zip",
+      "url": "https://cdn.modrinth.com/data/U5SedJ9S/versions/4dNK8b2b/%5B1.6%5D%20Enhanced%20Boss%20Bars.zip",
+      "sha1": "a6b76044420deb0fda21ee8748d4079ddf7a1f9f"
+    },
+    {
+      "path": "resourcepacks/Glowing+Ender+Dragon.zip",
+      "url": "https://cdn.modrinth.com/data/h75GeRNu/versions/XFoZWBRz/Glowing%2BEnder%2BDragon.zip",
+      "sha1": "9ab31a232bf4a2c615acf0eca52aae2acd97a73d"
+    },
+    {
+      "path": "resourcepacks/glowy-nether-portals.zip",
+      "url": "https://cdn.modrinth.com/data/k7um3II4/versions/bbL23zQU/%C2%A7d%C2%A7lGlowy%20Nether%20Portals.zip",
+      "sha1": "18d275d55cd16cea624796d0206d00ca6e983bd4"
+    },
+    {
+      "path": "resourcepacks/Icons v.1.14.zip",
+      "url": "https://cdn.modrinth.com/data/O7z3QKAG/versions/5mLQJaIu/Icons%20v.1.14.zip",
+      "sha1": "febb55bee872325eaeaa1d361c275d212762c902"
+    },
+    {
+      "path": "resourcepacks/Low Shield.zip",
+      "url": "https://cdn.modrinth.com/data/CZrLuVQo/versions/AV6Mwfm5/Low%20Shield.zip",
+      "sha1": "33361c7a9e514b4dafade25b06051035b39b0196"
+    },
+    {
+      "path": "resourcepacks/low-on-fire.zip",
+      "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
+      "sha1": "96932a034fff4cd0cad08ba12db730450c4772da"
+    },
+    {
+      "path": "resourcepacks/rey_de_la_paja_resourcepack_1.21.1_v2.zip",
+      "url": "https://raw.githubusercontent.com/josesitocruz777/papusafio-pack/main/pack/resourcepacks/rey_de_la_paja_resourcepack_1.21.1_v2.zip",
+      "sha1": "8920cabd65401192a43ad80ea62f4baf71f00b02"
+    },
+    {
+      "path": "resourcepacks/shurees-potions-cit.zip",
+      "url": "https://cdn.modrinth.com/data/eqiooCPB/versions/NB9fQ2WC/shureee%27s%20Potions%20CIT.zip",
+      "sha1": "c8fbc3407f6420bd90f1f44f3931e9a56f283d9f"
+    },
+    {
+      "path": "resourcepacks/torches-reimagined.zip",
+      "url": "https://cdn.modrinth.com/data/pfnQDIWs/versions/8LDDztpb/%C2%A7eTorches%C2%A78-%C2%A7eReimagined%C2%A70_%C2%A78%5Bv1.10%5D%C2%A70.zip",
+      "sha1": "ad11f146736e4cbecb427e87edb7770393382fc4"
+    },
+    {
+      "path": "resourcepacks/true-ending-dragon-music-v1.zip",
+      "url": "https://cdn.modrinth.com/data/ZltblCOt/versions/uTOUpxTI/true-ending-dragon-music-v1.zip",
+      "sha1": "93aaaacdde99601ad519e1970255e52be8a09b0e"
+    },
+    {
+      "path": "mods/libjf-3.17.5.jar",
+      "url": "https://cdn.modrinth.com/data/WKwQAwke/versions/WRFFw4eh/libjf-3.17.5.jar",
+      "sha1": "67c0111a22b4b058e6f08c1e607d8e9605612716"
+    },
+    {
+      "path": "mods/respackopts-4.14.0+1.21.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/TiF5QWZY/versions/y5eBSMkZ/respackopts-4.14.0%2B1.21.1.4.jar",
+      "sha1": "f32957a737d953a0422d4aaa5111ed1c1fe4a2ba"
     }
+  ],
+  "resourcepacks": [
+    "Captcha.zip",
+    "Default-Dark-Mode-1.20.2+-2025.5.0.zip",
+    "Enchantment Outlines.zip",
+    "EnderEyes_26.3_v3.1.zip",
+    "Glowing+Ender+Dragon.zip",
+    "Icons v.1.14.zip",
+    "Low Shield.zip",
+    "cubic-sun-moon-v1.8.5.zip",
+    "enchanting-table-magic-circle.zip",
+    "enhanced-boss-bars.zip",
+    "glowy-nether-portals.zip",
+    "low-on-fire.zip",
+    "rey_de_la_paja_resourcepack_1.21.1_v2.zip",
+    "shurees-potions-cit.zip",
+    "torches-reimagined.zip",
+    "true-ending-dragon-music-v1.zip"
   ]
 }

@@ -429,11 +429,6 @@
       "sha1": "2b3f229ed746955b756807a92e09e9a32d636776"
     },
     {
-      "path": "mods/voidtotem-fabric-1.21.1-4.0.0 (1).jar",
-      "url": "https://cdn.modrinth.com/data/q6eiiQ07/versions/m8Kda85p/voidtotem-fabric-1.21.1-4.0.0.jar",
-      "sha1": "c96d52ce144783f1c85cefb8fb10e68d6d2e22e0"
-    },
-    {
       "path": "mods/voidtotem-fabric-1.21.1-4.0.0.jar",
       "url": "https://cdn.modrinth.com/data/q6eiiQ07/versions/m8Kda85p/voidtotem-fabric-1.21.1-4.0.0.jar",
       "sha1": "c96d52ce144783f1c85cefb8fb10e68d6d2e22e0"
@@ -592,6 +587,21 @@
       "path": "mods/respackopts-4.14.0+1.21.1.4.jar",
       "url": "https://cdn.modrinth.com/data/TiF5QWZY/versions/y5eBSMkZ/respackopts-4.14.0%2B1.21.1.4.jar",
       "sha1": "f32957a737d953a0422d4aaa5111ed1c1fe4a2ba"
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257"
+    },
+    {
+      "path": "mods/ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Yx1tgJMI/ScalableLux-0.1.0.1%2Bfabric.d0d58ab-all.jar",
+      "sha1": "2ce889d9b1b210eef005ea03c3bbb39289c26e3f"
+    },
+    {
+      "path": "mods/krypton-0.2.8.jar",
+      "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/Acz3ttTp/krypton-0.2.8.jar",
+      "sha1": "73e792eb5f120787becda4b87b6ff18b26caea50"
     }
   ],
   "resourcepacks": [
